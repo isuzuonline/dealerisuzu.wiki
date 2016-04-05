@@ -1,8 +1,9 @@
+**DEALER ISUZU CIKARANG BEKASI JAKARTA KARAWANG**
 Perkenalkan kami Dealer Resmi Isuzu Area Cikarang Bekasi Karawang menjaga kualitas kendaraan Isuzu yang dijual dengan terlebih dahulu melakukann Pre Delivery Inspection (PDI) oleh mekanik handal kami sebelum mengirim kendaraan pilihan ke rumah Anda. dan untuk Call Center 0877 4166 3126
 
 Berbagai Macam Type Isuzu : Truk & Bus Isuzu Elf, Isuzu Giga/ Medium Truk, Isuzu Panther, Isuzu PickUp, Isuzu Bison,Isuzu MUX dan Isuzu Dmax
 
-Kami adalah distributor dan dealer resmi mobil Isuzu terbesar di Indonesia, Astra Grup, menjual kendaraan merk Isuzu semua tipe
+Kami adalah distributor dan dealer resmi mobil Isuzu terbesar di Indonesia, DEALER ISUZU CIKARANG BEKASI JAKARTA KARAWANG, menjual kendaraan merk Isuzu semua tipe
 Produk Terbaru Isuzu
    PANTHER
 – ISUZU PANTHER LM SMART
